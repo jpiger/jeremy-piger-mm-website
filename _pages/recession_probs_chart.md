@@ -50,5 +50,7 @@ author_profile: true
 <a href="https://fred.stlouisfed.org/series/RECPROUSM156N">FRED</a> &middot;
 <a href="{{ '/recession_probs/' | relative_url }}">Back to U.S. Recession Probabilities</a></p>
 
+<p class="rc-notes">Questions? <a href="{% link _pages/recession_probs_faq.md %}">See the FAQ.</a></p>
+
 <script type="application/json" id="recession-data">{{ rp | jsonify }}</script>
 <script src="{{ '/assets/js/recession-chart.js' | relative_url }}"></script>
