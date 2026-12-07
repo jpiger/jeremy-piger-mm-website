@@ -18,8 +18,6 @@ For a time series of smoothed recession probabilities back to June 1967, select 
 
 [Interactive Graph]({% link _pages/recession_probs_chart.md %})
 
-[Graph (PDF)]({% link /assets/files/us_historical_probs_11_25_26.pdf %})
-
 [Excel File]({% link /assets/files/us_historical_probs_11_25_26.xlsx %})
 
 [FRED Database](https://fred.stlouisfed.org/series/RECPROUSM156N)
