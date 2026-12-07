@@ -11,7 +11,7 @@ comments: true
 
 <b>Release Date: November 25, 2026</b>
 
-Probability that the U.S. Economy was in Recession in September 2026: **1.2%**
+Probability that the U.S. Economy was in Recession in October 2026: **1.2%**
 
 
 For a time series of smoothed recession probabilities back to June 1967, select one of the following: 
