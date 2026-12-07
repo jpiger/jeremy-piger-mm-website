@@ -42,7 +42,7 @@ author_profile: true
   <p class="rc-legend"><span></span>NBER recessions</p>
 </div>
 
-<p id="rc-help" class="rc-notes">Hover over the chart (or tap, or focus it and use the arrow keys) to see the probability for each month.</p>
+<p id="rc-help" class="rc-notes">Hover over the chart to see the probability for each month.</p>
 
 <p class="rc-notes">Notes: {{ rp.notes }}</p>
 
